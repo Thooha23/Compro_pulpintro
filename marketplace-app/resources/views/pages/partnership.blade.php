@@ -31,12 +31,12 @@
 
 
                     {{-- Partnership 2 --}}
-                    <a href="https://www.google.com"
+                    <a href="https://www.essilorluxottica.com/en/"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="partner-item">
 
-                        <img src="{{ asset('assets/images/partner-2.png') }}"
+                        <img src="{{ asset('assets/images/partnership/logo2.png') }}"
                             alt="Partner 2">
 
                     </a>
@@ -48,7 +48,7 @@
                     rel="noopener noreferrer"
                     class="partner-item">
 
-                        <img src="{{ asset('assets/images/partner-3.png') }}"
+                        <img src="{{ asset('assets/images/partnership/logo3.png') }}"
                             alt="Partner 3">
 
                     </a>
@@ -88,12 +88,12 @@
 
                     </a>
 
-                    <a href="https://www.google.com"
+                    <a href="https://www.essilorluxottica.com/en/"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="partner-item">
 
-                        <img src="{{ asset('assets/images/partner-2.png') }}"
+                        <img src="{{ asset('assets/images/partnership/logo2.png') }}"
                             alt="Partner 2">
 
                     </a>
@@ -103,7 +103,7 @@
                     rel="noopener noreferrer"
                     class="partner-item">
 
-                        <img src="{{ asset('assets/images/partner-3.png') }}"
+                        <img src="{{ asset('assets/images/partnership/logo3.png') }}"
                             alt="Partner 3">
 
                     </a>

@@ -250,9 +250,11 @@ header .btn {
     width: min(520px, 75vw);
     max-width: 100%;
     height: auto;
+    margin: 0 auto;
+    background: rgb(255, 254, 254);
 
     filter: drop-shadow(
-        0 4px 10px rgba(0, 0, 0, 0.35)
+        0 4px 10px rgba(1, 1, 1, 1)
     );
 }
 
@@ -525,6 +527,354 @@ header .btn {
 
 .moment-btn-right {
     right: 5px;
+}
+
+/* ================= COUNT DATA ================= */
+
+.count-section {
+    position: relative;
+    padding: 85px 0;
+    overflow: hidden;
+    background: #faf6f0;
+}
+
+.count-heading {
+    max-width: 700px;
+    margin: 0 auto 45px;
+}
+
+.count-subtitle {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: #f5298e;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.count-title {
+    margin-bottom: 15px;
+    color: #202020;
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(25px, 3vw, 38px);
+    font-weight: 800;
+}
+
+.count-description {
+    margin-bottom: 0;
+    color: #737373;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.count-card {
+    position: relative;
+    height: 100%;
+    padding: 30px 18px;
+    overflow: hidden;
+    text-align: center;
+    background: #fff;
+    border: 1px solid rgba(0, 0, 0, 0.045);
+    border-radius: 20px;
+    box-shadow: 0 8px 28px rgba(32, 32, 32, 0.045);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.count-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 16px 35px rgba(32, 32, 32, 0.10);
+}
+
+.count-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 62px;
+    height: 62px;
+    margin: 0 auto 20px;
+    border-radius: 18px;
+    font-size: 27px;
+}
+
+.count-pink {
+    color: #f5298e;
+    background: #fff0f7;
+}
+
+.count-orange {
+    color: #f68b1f;
+    background: #fff3e5;
+}
+
+.count-blue {
+    color: #268fd0;
+    background: #eaf6ff;
+}
+
+.count-green {
+    color: #36a66a;
+    background: #eaf8ef;
+}
+
+.count-number {
+    margin-bottom: 8px;
+    color: #202020;
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(30px, 3vw, 43px);
+    font-weight: 800;
+    line-height: 1.2;
+    font-variant-numeric: tabular-nums;
+}
+
+.count-number::after {
+    content: "+";
+    margin-left: 3px;
+    color: #f5298e;
+    font-size: 0.65em;
+    vertical-align: top;
+}
+
+.count-label {
+    margin-bottom: 7px;
+    color: #333;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.count-note {
+    color: #929292;
+    font-size: 12px;
+}
+
+@media (max-width: 575.98px) {
+    .count-section {
+        padding: 55px 0;
+    }
+
+    .count-heading {
+        margin-bottom: 30px;
+        padding: 0 8px;
+    }
+
+    .count-description {
+        font-size: 13px;
+    }
+
+    .count-card {
+        padding: 23px 10px;
+        border-radius: 15px;
+    }
+
+    .count-icon {
+        width: 48px;
+        height: 48px;
+        margin-bottom: 15px;
+        border-radius: 14px;
+        font-size: 22px;
+    }
+
+    .count-label {
+        font-size: 13px;
+    }
+
+    .count-note {
+        font-size: 11px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .count-card {
+        transition: none;
+    }
+}
+
+/* ================= PRODUCTS SECTION ================= */
+
+.products-section {
+    background: #f8f6f2;
+    padding: 70px 0;
+}
+
+.products-subtitle {
+    display: inline-block;
+    color: #f5298e;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.products-heading {
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(25px, 3vw, 36px);
+    color: #171717;
+}
+
+.products-description {
+    color: #6c757d;
+    font-size: 15px;
+    line-height: 1.7;
+    max-width: 600px;
+}
+
+.product-card {
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid #eee;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.10);
+}
+
+.product-image-wrapper {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    background: #fff;
+    overflow: hidden;
+}
+
+.product-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.product-card:hover .product-image {
+    transform: scale(1.05);
+}
+
+.product-card-body {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    height: calc(100% - 0px);
+}
+
+.product-name {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #222;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.product-description {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #6c757d;
+    flex-grow: 1;
+}
+
+.product-card-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.product-price {
+    font-weight: 700;
+    color: #f68b1f;
+    font-size: 16px;
+}
+
+.btn-product-detail {
+    background: #f5298e;
+    color: #fff;
+    border: 1px solid #f5298e;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 9px 15px;
+}
+
+.btn-product-detail:hover {
+    background: #d91a77;
+    color: #fff;
+    border-color: #d91a77;
+}
+
+.btn-products-more {
+    background: #f68b1f;
+    color: #fff;
+    border: 1px solid #f68b1f;
+    border-radius: 50px;
+    padding: 12px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: 0.3s ease;
+}
+
+.btn-products-more:hover {
+    background: #df7410;
+    color: #fff;
+    border-color: #df7410;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 575.98px) {
+    .products-section {
+        padding: 45px 0;
+    }
+
+    .products-section .container {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .products-heading {
+        font-size: 25px;
+    }
+
+    .products-description {
+        font-size: 13px;
+    }
+
+    .product-card-body {
+        padding: 14px;
+    }
+
+    .product-name {
+        font-size: 14px;
+    }
+
+    .product-description {
+        font-size: 12px;
+    }
+
+    .product-card-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .btn-product-detail {
+        width: 100%;
+    }
+
+    .btn-products-more {
+        white-space: normal;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .product-card,
+    .product-image,
+    .btn-products-more,
+    .btn-product-detail {
+        transition: none;
+    }
 }
 
 /* =========================================
@@ -1059,8 +1409,8 @@ header .btn {
 
 .service-icon {
     position: absolute;
-    top: 0;
-    left: 10px;
+    top: 15px;
+    left: 15px;
 
     width: 62px;
     height: 62px;

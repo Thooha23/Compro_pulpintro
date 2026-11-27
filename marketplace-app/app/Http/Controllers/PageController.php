@@ -16,13 +16,13 @@ class PageController extends Controller
                 'image' => 'assets/images/childhood_cancer.jpg',
             ],
             [
-                'title' => 'Childhood Cancer',
-                'description' => 'In collaboration with Lions Club Victory Pioneer, serving children with cancer through play and creative arts.',
+                'title' => 'Diabetes Awareness',
+                'description' => 'In collaboration with Lions Club Victory Pioneer, serving children with diabetes through education and support.',
                 'image' => 'assets/images/diabetes.jpg',
             ],
             [
-                'title' => 'Childhood Cancer',
-                'description' => 'In collaboration with Lions Club Victory Pioneer, serving children with cancer through play and creative arts.',
+                'title' => 'Environmental Conservation',
+                'description' => 'In collaboration with Lions Club Victory Pioneer, serving children with diabetes through education and support.',
                 'image' => 'assets/images/environment.jpg',
             ],
         ];

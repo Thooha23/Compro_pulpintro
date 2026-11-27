@@ -80,7 +80,7 @@
                                         Muhamad Akmal
                                     </h6>
                                     <small class="text-muted">
-                                        Vice President
+                                        First Vice President
                                     </small>
                                 </div>
                             </div>
@@ -95,7 +95,7 @@
                                         Nama
                                     </h6>
                                     <small class="text-muted">
-                                        Jabatan
+                                        Second Vice President
                                     </small>
                                 </div>
                             </div>
@@ -110,7 +110,67 @@
                                         Nama
                                     </h6>
                                     <small class="text-muted">
-                                        Jabatan
+                                        Secretary
+                                    </small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                            <div class="card-fluid structure-card h-100 border-0 shadow-sm">
+                                <div class="structure-image">
+                                    <img>
+                                </div>
+                                <div class="card-body text-center">
+                                    <h6 class="fw-bold mb-1">
+                                        Nama
+                                    </h6>
+                                    <small class="text-muted">
+                                        Treasurer
+                                    </small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                            <div class="card-fluid structure-card h-100 border-0 shadow-sm">
+                                <div class="structure-image">
+                                    <img>
+                                </div>
+                                <div class="card-body text-center">
+                                    <h6 class="fw-bold mb-1">
+                                        Nama
+                                    </h6>
+                                    <small class="text-muted">
+                                        Membership Chairperson
+                                    </small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                            <div class="card-fluid structure-card h-100 border-0 shadow-sm">
+                                <div class="structure-image">
+                                    <img>
+                                </div>
+                                <div class="card-body text-center">
+                                    <h6 class="fw-bold mb-1">
+                                        Nama
+                                    </h6>
+                                    <small class="text-muted">
+                                        Service Chairperson
+                                    </small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                            <div class="card-fluid structure-card h-100 border-0 shadow-sm">
+                                <div class="structure-image">
+                                    <img>
+                                </div>
+                                <div class="card-body text-center">
+                                    <h6 class="fw-bold mb-1">
+                                        Nama
+                                    </h6>
+                                    <small class="text-muted">
+                                        Marketing Communications Chairperson
                                     </small>
                                 </div>
                             </div>

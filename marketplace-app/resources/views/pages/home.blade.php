@@ -156,7 +156,81 @@
         </div>
 
     </section>
+    
+    {{-- ================= COUNT DATA ================= --}}
+    <section class="count-section">
+        <div class="container">
 
+            <div class="count-heading text-center">
+                <span class="count-subtitle">OUR IMPACT</span>
+
+                <h2 class="count-title">
+                    Together, We Make a Difference
+                </h2>
+
+                <p class="count-description">
+                    Creating a positive impact through community service,
+                    collaboration, and humanitarian activities.
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                {{-- SOCIAL ACTIVITIES --}}
+                <div class="col-6 col-lg-3">
+                    <div class="count-card">
+                        <div class="count-icon count-pink">
+                            <i class="bi bi-heart-pulse-fill"></i>
+                        </div>
+
+                        <h3 class="count-number" data-target="25">0</h3>
+                        <p class="count-label">Social Activities</p>
+                        <span class="count-note">Community service</span>
+                    </div>
+                </div>
+
+                {{-- PARTNERSHIP --}}
+                <div class="col-6 col-lg-3">
+                    <div class="count-card">
+                        <div class="count-icon count-orange">
+                            <i class="bi bi-buildings-fill"></i>
+                        </div>
+
+                        <h3 class="count-number" data-target="15">0</h3>
+                        <p class="count-label">Our Partners</p>
+                        <span class="count-note">Growing together</span>
+                    </div>
+                </div>
+
+                {{-- MEMBERS --}}
+                <div class="col-6 col-lg-3">
+                    <div class="count-card">
+                        <div class="count-icon count-blue">
+                            <i class="bi bi-people-fill"></i>
+                        </div>
+
+                        <h3 class="count-number" data-target="30">0</h3>
+                        <p class="count-label">Club Members</p>
+                        <span class="count-note">United in service</span>
+                    </div>
+                </div>
+
+                {{-- BENEFICIARIES --}}
+                <div class="col-6 col-lg-3">
+                    <div class="count-card">
+                        <div class="count-icon count-green">
+                            <i class="bi bi-hand-thumbs-up-fill"></i>
+                        </div>
+
+                        <h3 class="count-number" data-target="500">0</h3>
+                        <p class="count-label">People Impacted</p>
+                        <span class="count-note">Making lives better</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
 
     {{-- ================= KEY MOMENTS ================= --}}
     <section class="key-moments-section">
@@ -249,6 +323,126 @@
 
     </section>
 
+    {{-- ================= PRODUCTS SECTION ================= --}}
+    <section class="products-section py-5">
+        <div class="container">
+
+            {{-- Section Header --}}
+            <div class="d-flex flex-column flex-md-row
+                        justify-content-between align-items-md-end
+                        gap-3 mb-4">
+
+                <div>
+                    <span class="products-subtitle">SUPPORT OUR CAUSE</span>
+                    <h2 class="products-heading fw-bold mb-2">
+                        OUR PRODUCTS
+                    </h2>
+                    <p class="products-description mb-0">
+                        Discover our products and support meaningful
+                        community service through every purchase.
+                    </p>
+                </div>
+
+                <a href="{{ route('fundraising') }}"
+                class="btn btn-products-more">
+                    Lihat Lebih Banyak
+                    <i class="bi bi-arrow-right ms-2"></i>
+                </a>
+
+            </div>
+
+            {{-- Product Cards --}}
+            @php
+                $products = [
+                    [
+                        'name' => 'Lions Club Merchandise',
+                        'price' => 'Rp150.000',
+                        'image' => 'assets/images/products/merchandise.jpg',
+                        'description' => 'Merchandise resmi untuk mendukung semangat pelayanan.'
+                    ],
+                    [
+                        'name' => 'Lions Club T-Shirt',
+                        'price' => 'Rp125.000',
+                        'image' => 'assets/images/products/tshirt.jpg',
+                        'description' => 'Kaos dengan desain yang merepresentasikan kepedulian.'
+                    ],
+                    [
+                        'name' => 'Lions Club Tote Bag',
+                        'price' => 'Rp75.000',
+                        'image' => 'assets/images/products/totebag.jpg',
+                        'description' => 'Tas praktis untuk menemani aktivitas sehari-hari.'
+                    ],
+                    [
+                        'name' => 'Special Gift Package',
+                        'price' => 'Rp200.000',
+                        'image' => 'assets/images/products/gift.jpg',
+                        'description' => 'Pilihan hadiah untuk berbagi kepedulian.'
+                    ],
+                ];
+            @endphp
+
+            <div class="row g-4">
+
+                @foreach ($products as $product)
+                    <div class="col-12 col-sm-6 col-lg-3">
+
+                        <div class="product-card h-100">
+
+                            <div class="product-image-wrapper">
+                                <img
+                                    src="{{ asset($product['image']) }}"
+                                    alt="{{ $product['name'] }}"
+                                    class="product-image"
+                                    loading="lazy"
+                                    onerror="this.onerror=null;this.src='{{ asset('assets/images/logo-jakarta-pulpintro.jpeg') }}';"
+                                >
+                            </div>
+
+                            <div class="product-card-body">
+
+                                <h5 class="product-name">
+                                    {{ $product['name'] }}
+                                </h5>
+
+                                <p class="product-description">
+                                    {{ $product['description'] }}
+                                </p>
+
+                                <div class="product-card-footer">
+                                    <span class="product-price">
+                                        {{ $product['price'] }}
+                                    </span>
+
+                                    <a
+                                        href="{{ route('fundraising') }}"
+                                        class="btn btn-product-detail"
+                                    >
+                                        Lihat Produk
+                                    </a>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                @endforeach
+
+            </div>
+
+            {{-- Mobile / Bottom CTA --}}
+            <div class="text-center mt-5">
+                <a href="{{ route('fundraising') }}"
+                class="btn btn-products-more">
+                    Lihat Semua Produk
+                    <i class="bi bi-arrow-right ms-2"></i>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+
 
     {{-- ================= SCRIPT ================= --}}
     <script>
@@ -271,6 +465,60 @@
             });
 
         }
+
+        document.addEventListener('DOMContentLoaded', function () {
+            const counters = document.querySelectorAll('.count-number');
+            const duration = 1600;
+
+            function animateCounter(counter) {
+                if (counter.dataset.animated === 'true') return;
+
+                counter.dataset.animated = 'true';
+
+                const target = Number(counter.dataset.target) || 0;
+                const startTime = performance.now();
+
+                function update(currentTime) {
+                    const progress = Math.min(
+                        (currentTime - startTime) / duration,
+                        1
+                    );
+
+                    // Ease-out agar animasi melambat secara halus
+                    const eased = 1 - Math.pow(1 - progress, 4);
+                    const current = Math.floor(eased * target);
+
+                    counter.textContent = current.toLocaleString('id-ID');
+
+                    if (progress < 1) {
+                        requestAnimationFrame(update);
+                    } else {
+                        counter.textContent = target.toLocaleString('id-ID');
+                    }
+                }
+
+                requestAnimationFrame(update);
+            }
+
+            if ('IntersectionObserver' in window) {
+                const observer = new IntersectionObserver(function (entries) {
+                    entries.forEach(function (entry) {
+                        if (entry.isIntersecting) {
+                            animateCounter(entry.target);
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, {
+                    threshold: 0.35
+                });
+
+                counters.forEach(function (counter) {
+                    observer.observe(counter);
+                });
+            } else {
+                counters.forEach(animateCounter);
+            }
+        });
 
     </script>
 
